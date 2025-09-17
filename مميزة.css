@@ -1,0 +1,48 @@
+p{
+    color: rgb(133, 8, 14);
+}
+
+header{
+    color: rgb(74, 50, 97);
+    border-style:groove;
+    border-radius: 20px;
+
+    padding: 20px;
+    margin: 20px;
+    background-color: rgb(249, 228, 200);
+    text-align: center;
+
+}
+
+nav ul li{
+    color: rgb(15, 17, 16);
+}
+body{
+    background-color: rgb(235, 218, 199);
+}
+#container{
+display: flex;
+flex-direction: row;
+}
+img{
+    
+}
+body{
+    direction:rtl;
+}
+
+nav img{
+            box-shadow: 2px 10px 10px brown;
+flex-direction: row;
+}
+section  img{
+     box-shadow: 2px 10px 10px brown;
+    display: inline;
+}
+@media(max-width:200px){
+
+    body{
+        background-color: blue;
+    }
+    
+}

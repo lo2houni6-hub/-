@@ -1,0 +1,15 @@
+#email:focus:invalid{
+    background-color: url(telephone-fill.svg) no-repeat;
+}
+
+body{
+    direction:rtl;
+    background-color: antiquewhite;
+}
+video,source{
+    box-shadow:2px 10px 10px brown;
+    flex: auto;
+}
+p,h1{
+    text-align: center;
+}
